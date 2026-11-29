@@ -17,12 +17,12 @@ At the centre of a toy model sits the Mother Clock. Its gears wind up workshops 
 </p>
 
 <p align="center">
-  <img src="images/menu_titre.png" alt="Title screen with the 3D Mother Clock" width="49%">
+  <img src="images/menu_titre.png" alt="Title screen: the model sits on a table in a living room" width="49%">
   <img src="images/pont_jouets_dessus.png" alt="Wind-up toys holding a bridge" width="49%">
 </p>
 <p align="center">
   <img src="images/carte_le_manege.png" alt="The Merry-go-round map" width="32%">
-  <img src="images/carte_le_rail_train.png" alt="The Rail map and its little train" width="32%">
+  <img src="images/carte_le_rail_train.png" alt="The Rail map: the little toy train and its wagons" width="32%">
   <img src="images/carte_la_serre.png" alt="The Greenhouse map" width="32%">
 </p>
 
@@ -32,7 +32,7 @@ At the centre of a toy model sits the Mother Clock. Its gears wind up workshops 
 - **Energy flows from the clock** through gear chains. Only powered workshops produce toys, so every placement is a small puzzle.
 - **Swarm against swarm.** Hundreds of wind-up toys against hundreds of beetles, on screen at the same time.
 - **10-wave runs (~15 min),** a story campaign with comic-strip chapters, several maps, free play, a daily challenge, meta-progression, chests with rare turrets and boss waves.
-- **Three languages:** French, English and Portuguese.
+- **Eleven languages:** French, English, Portuguese, Spanish, Italian, German, Russian, Arabic, Simplified Chinese, Japanese and Korean. French is the original; the others are machine translations, and corrections are welcome in the issues.
 
 ## Install
 
