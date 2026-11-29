@@ -22,7 +22,7 @@ At the centre of a toy model sits the Mother Clock. Its gears wind up workshops 
 </p>
 <p align="center">
   <img src="images/carte_le_manege.png" alt="The Merry-go-round map" width="32%">
-  <img src="images/carte_le_rail_train.png" alt="The Rail map: the little toy train and its wagons" width="32%">
+  <img src="images/carte_le_rail_train.png" alt="The Rail map: the toy locomotive and its two wagons, close-up" width="32%">
   <img src="images/carte_la_serre.png" alt="The Greenhouse map" width="32%">
 </p>
 
