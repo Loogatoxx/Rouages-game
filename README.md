@@ -5,11 +5,11 @@ At the centre of a toy model sits the Mother Clock. Its gears wind up workshops 
 
 ![Godot](https://img.shields.io/badge/Godot-4.7-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 ![Platforms](https://img.shields.io/badge/platforms-macOS%20%7C%20Windows-2ea043?style=flat-square)
-![Version](https://img.shields.io/badge/version-0.8%20preview-D97757?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.0-D97757?style=flat-square)
 ![Multi-agent](https://img.shields.io/badge/built%20by-Claude%20%2B%20Codex%20%2B%20Gemini-D97757?style=flat-square)
 
 <p align="center">
-  <a href="https://github.com/Loogatoxx/Rouages-game/releases/latest"><b>⬇️ Download the latest build (macOS / Windows)</b></a>
+  <a href="https://github.com/Loogatoxx/Rouages-game/releases/latest"><b>⬇️ Download Rouages 1.0 (macOS / Windows)</b></a>
 </p>
 
 <p align="center">
@@ -21,6 +21,9 @@ At the centre of a toy model sits the Mother Clock. Its gears wind up workshops 
   <img src="images/pont_jouets_dessus.png" alt="Wind-up toys holding a bridge" width="49%">
 </p>
 <p align="center">
+  <img src="images/tutoriel_pas_a_pas.png" alt="The step-by-step tutorial: a gloved hand shows which piece to rotate so the gear teeth touch" width="100%">
+</p>
+<p align="center">
   <img src="images/carte_le_manege.png" alt="The Merry-go-round map" width="32%">
   <img src="images/carte_le_rail_train.png" alt="The Rail map: the toy locomotive and its two wagons, close-up" width="32%">
   <img src="images/carte_la_serre.png" alt="The Greenhouse map" width="32%">
@@ -28,10 +31,11 @@ At the centre of a toy model sits the Mother Clock. Its gears wind up workshops 
 
 ## The game
 
+- **Learn by doing.** A step-by-step tutorial shows one action at a time, with a spotlight and an animated hand: take a workshop, place it next to the Clock, link it with a gear, upgrade it.
 - **A board that grows.** Between waves, draft 1 lot out of 3 and place tiles. Each tile has gear ports on its sides, and rotating it rotates the ports.
 - **Energy flows from the clock** through gear chains. Only powered workshops produce toys, so every placement is a small puzzle.
 - **Swarm against swarm.** Hundreds of wind-up toys against hundreds of beetles, on screen at the same time.
-- **10-wave runs (~15 min),** a story campaign with comic-strip chapters, several maps, free play, a daily challenge, meta-progression, chests with rare turrets and boss waves.
+- **10-wave runs (~15 min),** a six-chapter story campaign with comic-strip intros (the first chapter is a short 5-wave introduction), several maps, free play, a daily challenge, meta-progression, chests with rare turrets and boss waves.
 - **Eleven languages:** French, English, Portuguese, Spanish, Italian, German, Russian, Arabic, Simplified Chinese, Japanese and Korean. French is the original; the others are machine translations, and corrections are welcome in the issues.
 
 ## Install
@@ -40,7 +44,7 @@ At the centre of a toy model sits the Mother Clock. Its gears wind up workshops 
 2. **macOS:** the app is not signed by Apple yet. The first time, **right-click `Rouages.app` → Open → Open**.
 3. **Windows:** the game is not code-signed yet, so Windows SmartScreen may show a blue "Windows protected your PC" screen. Click **More info → Run anyway**. Keep `Rouages.exe` and `Rouages.pck` in the same folder.
 
-The game caps itself at 60 FPS with V-Sync, and graphics presets are in the options if your computer runs hot.
+The game caps itself at 60 FPS with V-Sync and drops to 30 FPS while you plan without moving, outside waves. If your computer still runs hot, pick the "Economy" graphics preset in the options.
 
 ## How it's built: one project lead, several AI agents
 
